@@ -25,6 +25,8 @@ jobs:
         uses: astral-sh/setup-uv@v10.4.0
         with:
           enable-cache: true
+          version: latest-known
+          require-checksums: true
 
       - name: 🧪 Run smoke test
         run: uv run python scripts/smoke_test.py
